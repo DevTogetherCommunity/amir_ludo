@@ -68,7 +68,7 @@ class Character{
 
         //add effect logic 
         for (let i = 0; i < moveBy; i++) {
-        // add logic to make sure Character doesn't move where it is not legally allowed to go
+         
         this.position +=1;
         // checkForSpecialStuff(this);
      }
